@@ -116,7 +116,7 @@ def application(environ, start_response):
 </li>
 ''')
             body.append('</ul>')
-        content = render_template("Notas", "\n".join(body))
+        content = render_template("Notas (python)", "\n".join(body))
         start_response("200 OK", [("Content-Type", "text/html; charset=utf-8")])
         return [content.encode("utf-8")]
 
